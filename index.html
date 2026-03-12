@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ableton Live for Windows - Official installer and setup guide">
+    <meta name="keywords" content="Ableton Live, Windows, installer, setup, official">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <title>Ableton Live</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        h1 {
+            font-size: 4rem;
+            background: linear-gradient(90deg, #06b6d4, #22d3ee);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .cta-button {
+            background-color: #06b6d4;
+            color: white;
+            padding: 16px 48px;
+            border-radius: 12px;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            font-size: 1.25rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: #a0aec0;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 50px 20px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-title {
+            font-size: 1.25rem;
+            margin: 10px 0;
+        }
+
+        .stats {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .stat {
+            font-size: 2rem;
+            margin: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #a0aec0;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 3rem;
+            }
+            .cta-button {
+                padding: 12px 24px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Ableton Live</h1>
+        <h2>Your creative partner for music production</h2>
+        <button class="cta-button" onclick="window.location.href='https://google.com'">Install Ableton</button>
+        <p class="subtitle">Get started in minutes</p>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3 class="feature-title">Intuitive Interface</h3>
+            <p>Seamlessly navigate through your music projects with an easy-to-use interface.</p>
+        </div>
+        <div class="feature-card">
+            <h3 class="feature-title">Powerful Tools</h3>
+            <p>Utilize powerful tools and features to enhance your music production experience.</p>
+        </div>
+        <div class="feature-card">
+            <h3 class="feature-title">Collaboration Ready</h3>
+            <p>Collaborate with other artists effortlessly to create amazing tracks together.</p>
+        </div>
+        <div class="feature-card">
+            <h3 class="feature-title">Extensive Library</h3>
+            <p>Access a vast library of sounds and effects for your creative projects.</p>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat">10M+ Users</div>
+        <div class="stat">4.8★ Rating</div>
+        <div class="stat">Windows 10/11</div>
+    </section>
+
+    <footer class="footer">
+        Version 1.0
+    </footer>
+
+</body>
+</html>
